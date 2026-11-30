@@ -1,0 +1,44 @@
+﻿customer_id,name,type,area,payment_terms_days,payment_behaviour,gstin,phone
+C001,Anand Provision Store,retailer,Palasia,15,on_time,23YYKHT3300R1Z9,+91 53236 17080
+C002,Gupta Sweets & Namkeen,retailer,Sarafa,15,on_time,23NWDMB8754N1Z3,+91 51897 55786
+C003,Mahakal Kirana Store,retailer,Dewas,15,on_time,23SPAZS5515W1Z7,+91 53272 26144
+C004,Ganesh Snacks Corner,retailer,Vijay Nagar,15,on_time,23FPMNO4922D1Z0,+91 52018 06388
+C005,Jain Snacks Corner,retailer,Geeta Bhawan,30,chronic,23RFBLD0326W1Z6,+91 51221 68627
+C006,Tiwari Provision Store,retailer,Dewas,30,chronic,23HAPUC9994A1Z0,+91 59273 93373
+C007,Agrawal Snacks Corner,retailer,Sanwer,30,slow,23REICN5444Z1Z0,+91 58108 39323
+C008,Raj Provision Store,retailer,Rau,30,on_time,23LFYJT8528O1Z4,+91 57205 00862
+C009,Ganesh Kirana Store,retailer,Sanwer,30,slow,23SUGXZ0180T1Z5,+91 58721 80303
+C010,Jain Sweets & Namkeen,retailer,Sarafa,15,slow,23AWQBR6754E1Z6,+91 55107 82526
+C011,Neelkanth Super Mart,retailer,Sarafa,30,slow,23ZIKLX5474R1Z5,+91 58774 72796
+C012,Jain General Store,retailer,Rau,30,slow,23NECAU6168T1Z8,+91 51127 86875
+C013,Verma General Store,retailer,Sarafa,30,on_time,23WKNOS4222C1Z4,+91 53498 82830
+C014,Chouhan Super Mart,retailer,Pithampur,30,slow,23SPOZA8089I1Z5,+91 58595 98204
+C015,Neelkanth General Store,retailer,Sanwer,30,chronic,23AMILO1433U1Z6,+91 51039 84176
+C016,Maa Departmental Store,retailer,Sarafa,15,slow,23GMUVU1608R1Z3,+91 51540 82407
+C017,Agrawal Super Mart,retailer,Sarafa,15,on_time,23UGKMR6476N1Z6,+91 58473 57510
+C018,Verma Sweets & Namkeen,retailer,Mhow,30,chronic,23DOFDN2910R1Z2,+91 55944 54026
+C019,Ganesh Sweets & Namkeen,retailer,Rajwada,15,on_time,23FYMBQ2618E1Z7,+91 51378 08650
+C020,Laxmi Super Mart,retailer,Mhow,15,slow,23IXISK8032P1Z6,+91 50820 54644
+C021,Om General Store,retailer,Pithampur,15,slow,23DHIWK8490I1Z6,+91 58747 62630
+C022,Om Super Mart,retailer,Sarafa,30,slow,23FLOHK1922K1Z0,+91 56024 70816
+C023,Shree Super Mart,retailer,Palasia,15,slow,23GWEWM7809M1Z5,+91 58271 58807
+C024,Shree Snacks Corner,retailer,Sanwer,30,slow,23SYVGH3384I1Z0,+91 50815 68013
+C025,Raj Departmental Store,retailer,Geeta Bhawan,15,chronic,23EZFEO3237R1Z6,+91 58003 83909
+C026,Sai Provision Store,retailer,Dewas,30,on_time,23MCJXT6322X1Z8,+91 52775 92943
+C027,Patel Sweets & Namkeen,retailer,Ujjain,15,on_time,23NOZUM5633Z1Z6,+91 50558 68800
+C028,Tiwari General Store,retailer,Palasia,30,slow,23DOFSF4167S1Z5,+91 56025 39738
+C029,Shree Provision Store,retailer,Annapurna,30,on_time,23TJZIE9345Y1Z3,+91 57017 38513
+C030,Chouhan General Store,retailer,Ujjain,30,slow,23DXHQY5563I1Z2,+91 52585 84648
+C031,Chouhan Snacks Corner,retailer,Palasia,15,on_time,23QVFWP4957G1Z3,+91 53000 67644
+C032,Agrawal Departmental Store,retailer,Geeta Bhawan,30,on_time,23ZCWVG2491F1Z3,+91 55532 82534
+C033,Patel Snacks Corner,retailer,Sarafa,15,slow,23DUVOQ6153H1Z0,+91 50007 63846
+C034,Sharma General Store,retailer,Sarafa,30,slow,23KPAQR3430O1Z2,+91 54552 15581
+C035,Sai Super Mart,retailer,Palasia,15,chronic,23CHNLI7452S1Z8,+91 58454 87367
+C036,Patel Departmental Store,retailer,Geeta Bhawan,30,on_time,23TZISR0680L1Z7,+91 53420 85224
+C037,Ganesh Super Mart,retailer,Mhow,15,on_time,23LZUZM4031J1Z3,+91 55229 59096
+C038,Ganesh General Store,retailer,Khajrana,15,slow,23EFIBH1110U1Z5,+91 59234 10438
+C039,Bansal Super Mart,retailer,Bhanwarkuan,15,slow,23MMHCT7886B1Z4,+91 50020 13271
+C040,Sai Departmental Store,retailer,Annapurna,30,on_time,23ZIBLA7039T1Z9,+91 55601 20075
+C041,Malwa Snack Distributors,distributor,Indore,30,on_time,23SJVNG0229P1Z7,+91 53122 98579
+C042,Nimar Foods Distribution,distributor,Khargone,30,on_time,23ZGNPJ9734H1Z5,+91 55152 83700
+C043,Avantika Wholesale Traders,distributor,Ujjain,30,slow,23WLRDV0611K1Z2,+91 51375 47259

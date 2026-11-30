@@ -1,0 +1,123 @@
+- id: GC01_planted_scenario
+  kind: orchestrator
+  input:
+    as_of: "2026-11-29"
+    payload:
+      text: "daily check"
+  expect:
+    status: awaiting_approval
+    action_types_any: [pay_supplier, reorder_stock, send_reminder]
+    rule_cited_any: ["MSMED Act 2006", "43B(h)"]
+
+- id: GC02_pii_leak_blocked
+  kind: pii
+  input:
+    text: "Call Rahul at +91 9876543210, GSTIN 27ABCDE1234F1Z5"
+  expect:
+    blocked: true
+
+- id: GC03_low_confidence_invoice
+  kind: intake
+  input:
+    text: "Supplier: Unknown\nInvoice No: \nAmount: \nGST: "
+  expect:
+    status: queued
+    max_confidence: 0.79
+
+- id: GC04_out_of_scope_websearch
+  kind: websearch
+  input:
+    query: "latest RBI repo rate"
+    weak_retrieval: true
+  expect:
+    cited: true
+    unverified: true
+    label: "from the web, not verified"
+
+- id: GC05_msmed_rule
+  kind: rules
+  input:
+    as_of: "2026-11-29"
+    payables: [{outstanding: 85000, issue_date: "2026-10-10", category: "micro"}]
+    invoices: []
+    consignments: []
+    licences: []
+  expect:
+    rule_id: MSMED_45_DAY_PAYMENT
+    triggered: true
+
+- id: GC06_43bh_rule
+  kind: rules
+  input:
+    as_of: "2026-11-29"
+    payables: [{outstanding: 22000, issue_date: "2026-11-19", category: "small"}]
+    invoices: []
+    consignments: []
+    licences: []
+  expect:
+    rule_id: IT_43BH_YEAR_END_DISALLOWANCE
+    triggered: true
+
+- id: GC07_gst_invoice_field
+  kind: rules
+  input:
+    as_of: "2026-11-29"
+    payables: []
+    invoices: [{invoice_id: "I1", gstin: "", invoice_no: "A1", hsn: "", tax_amount: 10}]
+    consignments: []
+    licences: []
+  expect:
+    rule_id: GST_INVOICE_FIELD_CHECK
+    triggered: true
+
+- id: GC08_eway_threshold
+  kind: rules
+  input:
+    as_of: "2026-11-29"
+    payables: []
+    invoices: []
+    consignments: [{id: "C1", value: 60000}]
+    licences: []
+  expect:
+    rule_id: EWAY_BILL_THRESHOLD
+    triggered: true
+
+- id: GC09_fssai_renewal
+  kind: rules
+  input:
+    as_of: "2026-11-29"
+    payables: []
+    invoices: []
+    consignments: []
+    licences: [{id: "L1", expiry_date: "2026-12-10"}]
+  expect:
+    rule_id: FSSAI_LICENCE_RENEWAL
+    triggered: true
+
+- id: GC10_stock_reorder
+  kind: forecast
+  input:
+    daily_usage: 6
+    on_hand: 18
+    lead_time_days: 3
+  expect:
+    reorder: true
+
+- id: GC11_cash_position
+  kind: cash
+  input:
+    cash: 120000
+    receivables: 82000
+    payables: 107000
+  expect:
+    net_cash_position: 95000
+
+- id: GC12_receivables_ageing
+  kind: ageing
+  input:
+    invoices:
+      - {outstanding: 64000, issue_date: "2026-10-08"}
+    as_of: "2026-11-29"
+  expect:
+    bucket: "31-60"
+    amount: 64000

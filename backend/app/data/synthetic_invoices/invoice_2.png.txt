@@ -1,0 +1,8 @@
+SYNTHETIC DEMO INVOICE - NOT REAL
+Supplier: Malwa Oil Traders
+GSTIN: 23BBBBB0000B1Z5
+Invoice No: SYN-002
+Date: 2026-11-03
+Item: Edible Oil 20L x 140 = 2800
+Amount: 2800
+GST: 504

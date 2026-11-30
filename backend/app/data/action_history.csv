@@ -1,0 +1,51 @@
+﻿action_id,run_date,type,target_party_id,rupee_impact,rule_cited,decision,decision_reason,was_edited,outcome,outcome_after_days
+ACT001,2026-10-21,supplier_payment_reminder,S004,80800,MSMED-45D,approved,,False,restocked,1.0
+ACT002,2026-10-20,reorder,S004,6900,STOCK-COVER,approved,,False,paid,8.0
+ACT003,2026-09-28,retailer_reminder,C013,50800,RECEIVABLE-AGE,rejected,not needed this week,False,pending,
+ACT004,2026-09-22,compliance_alert,S001,49000,S43B-H,rejected,not needed this week,False,pending,
+ACT005,2026-09-18,compliance_alert,S005,21700,S43B-H,edited,wrong amount,True,ignored,2.0
+ACT006,2026-09-11,reorder,S002,97400,STOCK-COVER,rejected,"key distributor, will call",False,pending,
+ACT007,2026-09-25,reorder,S006,7800,STOCK-COVER,approved,,False,ignored,4.0
+ACT008,2026-11-02,reorder,S004,7900,STOCK-COVER,approved,,False,paid,4.0
+ACT009,2026-11-19,compliance_alert,S008,7700,S43B-H,rejected,not needed this week,False,pending,
+ACT010,2026-11-10,compliance_alert,S005,24800,S43B-H,edited,shorter message,True,ignored,9.0
+ACT011,2026-09-29,reorder,S005,77800,STOCK-COVER,edited,add UPI link,True,ignored,7.0
+ACT012,2026-10-09,supplier_payment_reminder,S003,116300,MSMED-45D,approved,,False,paid,2.0
+ACT013,2026-09-29,retailer_reminder,C033,37500,RECEIVABLE-AGE,rejected,already paid,False,pending,
+ACT014,2026-10-29,reorder,S002,63600,STOCK-COVER,approved,,False,paid,1.0
+ACT015,2026-10-04,supplier_payment_reminder,S008,105500,MSMED-45D,approved,,False,restocked,5.0
+ACT016,2026-10-01,supplier_payment_reminder,S007,7000,MSMED-45D,edited,shorter message,True,ignored,1.0
+ACT017,2026-10-23,retailer_reminder,C032,41900,RECEIVABLE-AGE,approved,,False,restocked,8.0
+ACT018,2026-09-27,reorder,S005,17600,STOCK-COVER,approved,,False,paid,2.0
+ACT019,2026-10-23,supplier_payment_reminder,S008,50600,MSMED-45D,rejected,already paid,False,pending,
+ACT020,2026-11-18,supplier_payment_reminder,S002,7900,MSMED-45D,edited,wrong amount,True,restocked,4.0
+ACT021,2026-10-10,reorder,S006,47800,STOCK-COVER,rejected,"key distributor, will call",False,pending,
+ACT022,2026-11-15,reorder,S004,64000,STOCK-COVER,rejected,"key distributor, will call",False,pending,
+ACT023,2026-09-15,supplier_payment_reminder,S008,8600,MSMED-45D,approved,,False,paid,6.0
+ACT024,2026-10-23,reorder,S005,69000,STOCK-COVER,approved,,False,paid,3.0
+ACT025,2026-11-12,retailer_reminder,C034,41300,RECEIVABLE-AGE,rejected,not needed this week,False,pending,
+ACT026,2026-09-18,supplier_payment_reminder,S007,36200,MSMED-45D,approved,,False,paid,3.0
+ACT027,2026-11-21,supplier_payment_reminder,S003,122000,MSMED-45D,approved,,False,ignored,7.0
+ACT028,2026-10-28,reorder,S005,78200,STOCK-COVER,edited,wrong amount,True,restocked,3.0
+ACT029,2026-10-05,retailer_reminder,C037,8400,RECEIVABLE-AGE,rejected,not needed this week,False,pending,
+ACT030,2026-10-22,retailer_reminder,C036,12100,RECEIVABLE-AGE,approved,,False,restocked,2.0
+ACT031,2026-10-09,supplier_payment_reminder,S005,14900,MSMED-45D,approved,,False,paid,5.0
+ACT032,2026-11-12,reorder,S007,86300,STOCK-COVER,edited,shorter message,True,paid,6.0
+ACT033,2026-11-05,supplier_payment_reminder,S004,23900,MSMED-45D,approved,,False,paid,7.0
+ACT034,2026-11-08,supplier_payment_reminder,S002,76600,MSMED-45D,approved,,False,paid,7.0
+ACT035,2026-10-03,retailer_reminder,C009,7100,RECEIVABLE-AGE,rejected,"key distributor, will call",False,pending,
+ACT036,2026-11-15,reorder,S007,44900,STOCK-COVER,approved,,False,paid,6.0
+ACT037,2026-11-01,supplier_payment_reminder,S005,51800,MSMED-45D,edited,tone too strong,True,paid,3.0
+ACT038,2026-10-06,compliance_alert,S002,48400,S43B-H,rejected,not needed this week,False,pending,
+ACT039,2026-10-10,supplier_payment_reminder,S002,106500,MSMED-45D,edited,tone too strong,True,paid,3.0
+ACT040,2026-10-20,supplier_payment_reminder,S008,8300,MSMED-45D,edited,shorter message,True,paid,3.0
+ACT041,2026-09-29,supplier_payment_reminder,S006,83000,MSMED-45D,edited,tone too strong,True,paid,3.0
+ACT042,2026-11-16,reorder,S008,15400,STOCK-COVER,approved,,False,paid,6.0
+ACT043,2026-09-23,reorder,S005,125300,STOCK-COVER,edited,add UPI link,True,paid,1.0
+ACT044,2026-09-25,compliance_alert,S008,22000,S43B-H,approved,,False,ignored,7.0
+ACT045,2026-10-28,reorder,S004,106200,STOCK-COVER,approved,,False,paid,3.0
+ACT046,2026-10-14,supplier_payment_reminder,S004,64000,MSMED-45D,approved,,False,restocked,9.0
+ACT047,2026-11-10,retailer_reminder,C007,7300,RECEIVABLE-AGE,approved,,False,paid,1.0
+ACT048,2026-10-06,retailer_reminder,C038,121900,RECEIVABLE-AGE,approved,,False,restocked,9.0
+ACT049,2026-11-07,supplier_payment_reminder,S005,21300,MSMED-45D,approved,,False,restocked,9.0
+ACT050,2026-10-29,retailer_reminder,C013,25000,RECEIVABLE-AGE,edited,add UPI link,True,restocked,6.0

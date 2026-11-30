@@ -1,0 +1,15 @@
+﻿item_id,name,kind,unit,base_rate,supplier_id,gst_rate_illustrative_pct,reorder_level
+I01,Besan,raw_material,kg,78.0,S001,5,2080.0
+I02,Groundnut oil,raw_material,litre,165.0,S002,5,1080.0
+I03,Palm oil,raw_material,litre,98.0,S003,5,1200.0
+I04,Peanuts,raw_material,kg,112.0,S008,5,700.0
+I05,Salt,raw_material,kg,12.0,S005,5,250.0
+I06,Spice mix,raw_material,kg,240.0,S004,5,240.0
+I07,Pouch 200g,raw_material,pcs,1.6,S006,18,14400.0
+I08,Pouch 500g,raw_material,pcs,2.4,S006,18,4800.0
+I09,Carton,raw_material,pcs,14.0,S007,12,720.0
+F01,Sev,finished_good,kg,230.0,,5,
+F02,Mixture,finished_good,kg,260.0,,5,
+F03,Bhujia,finished_good,kg,240.0,,5,
+F04,Khatta Meetha,finished_good,kg,250.0,,5,
+F05,Papdi,finished_good,kg,215.0,,5,

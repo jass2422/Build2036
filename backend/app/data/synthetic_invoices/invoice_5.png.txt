@@ -1,0 +1,8 @@
+SYNTHETIC DEMO INVOICE - NOT REAL
+Supplier: MP Transport Co
+GSTIN: 23EEEEE0000E1Z5
+Invoice No: SYN-005
+Date: 2026-11-09
+Item: Freight Service = 1500
+Amount: 1500
+GST: 270

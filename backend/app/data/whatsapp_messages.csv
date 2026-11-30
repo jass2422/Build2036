@@ -1,0 +1,61 @@
+﻿msg_id,timestamp,customer_id,text,intent,item_mentioned
+WA0052,2026-09-01 19:12:00,C012,"Payment kal tak kar dunga, Mixture ka naya maal bhej dena",payment_promise,
+WA0013,2026-09-01 19:37:00,C019,"30 kg Khatta Meetha chahiye, rate kya chal raha hai?",price_query,Khatta Meetha
+WA0058,2026-09-04 19:41:00,C025,आज 10 किलो Bhujia भेज देना,order,Bhujia
+WA0016,2026-09-05 08:32:00,C026,आज 50 किलो Khatta Meetha भेज देना,order,Khatta Meetha
+WA0060,2026-09-05 15:13:00,C011,Bhaiya 25 kg Khatta Meetha aur 5 kg Bhujia kal tak bhej do,order,Khatta Meetha
+WA0048,2026-09-06 12:27:00,C026,"Bhai Khatta Meetha khatam ho gaya, 20 kg turant chahiye",order,Khatta Meetha
+WA0009,2026-09-07 11:39:00,C019,"Payment kal tak kar dunga, Mixture ka naya maal bhej dena",payment_promise,
+WA0038,2026-09-08 12:06:00,C033,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0001,2026-09-09 16:22:00,C019,आज 30 किलो Bhujia भेज देना,order,Bhujia
+WA0041,2026-09-11 09:45:00,C029,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0031,2026-09-18 12:34:00,C015,"Bhai Bhujia khatam ho gaya, 10 kg turant chahiye",order,Bhujia
+WA0039,2026-09-18 14:59:00,C020,आज 10 किलो Khatta Meetha भेज देना,order,Khatta Meetha
+WA0035,2026-09-19 10:26:00,C018,"Bhai Papdi khatam ho gaya, 20 kg turant chahiye",order,Papdi
+WA0010,2026-09-19 11:46:00,C033,आज 40 किलो Papdi भेज देना,order,Papdi
+WA0054,2026-09-20 08:23:00,C041,Bhaiya 20 kg Bhujia aur 15 kg Sev kal tak bhej do,order,Bhujia
+WA0050,2026-09-20 19:51:00,C010,"Bhai Khatta Meetha khatam ho gaya, 10 kg turant chahiye",order,Khatta Meetha
+WA0033,2026-09-21 18:42:00,C016,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0015,2026-09-21 20:20:00,C028,"Bhai Khatta Meetha khatam ho gaya, 30 kg turant chahiye",order,Khatta Meetha
+WA0022,2026-09-22 10:49:00,C029,"Payment kal tak kar dunga, Papdi ka naya maal bhej dena",payment_promise,
+WA0026,2026-09-22 19:55:00,C023,Bhaiya 50 kg Sev aur 5 kg Bhujia kal tak bhej do,order,Sev
+WA0019,2026-09-24 11:55:00,C023,"Payment kal tak kar dunga, Sev ka naya maal bhej dena",payment_promise,
+WA0047,2026-09-28 19:49:00,C034,"Bhai Mixture khatam ho gaya, 10 kg turant chahiye",order,Mixture
+WA0020,2026-10-03 09:02:00,C043,"Bhai Khatta Meetha khatam ho gaya, 40 kg turant chahiye",order,Khatta Meetha
+WA0044,2026-10-03 15:25:00,C034,आज 25 किलो Mixture भेज देना,order,Mixture
+WA0006,2026-10-05 20:27:00,C027,"Payment kal tak kar dunga, Mixture ka naya maal bhej dena",payment_promise,
+WA0008,2026-10-05 20:28:00,C001,"20 kg Sev chahiye, rate kya chal raha hai?",price_query,Sev
+WA0051,2026-10-06 10:02:00,C025,आज 25 किलो Bhujia भेज देना,order,Bhujia
+WA0042,2026-10-06 10:48:00,C015,"Payment kal tak kar dunga, Bhujia ka naya maal bhej dena",payment_promise,
+WA0018,2026-10-07 11:15:00,C005,आज 30 किलो Khatta Meetha भेज देना,order,Khatta Meetha
+WA0017,2026-10-10 16:58:00,C034,Bhaiya 30 kg Mixture aur 15 kg Sev kal tak bhej do,order,Mixture
+WA0045,2026-10-11 11:50:00,C006,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0049,2026-10-12 11:04:00,C041,आज 20 किलो Sev भेज देना,order,Sev
+WA0029,2026-10-13 16:27:00,C029,"25 kg Sev chahiye, rate kya chal raha hai?",price_query,Sev
+WA0043,2026-10-16 11:30:00,C035,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0040,2026-10-22 20:09:00,C025,Bhaiya 50 kg Khatta Meetha aur 5 kg Bhujia kal tak bhej do,order,Khatta Meetha
+WA0011,2026-10-23 13:25:00,C009,"20 kg Sev chahiye, rate kya chal raha hai?",price_query,Sev
+WA0046,2026-10-24 10:51:00,C008,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0036,2026-10-26 08:12:00,C012,आज 20 किलो Bhujia भेज देना,order,Bhujia
+WA0037,2026-10-27 13:02:00,C042,आज 20 किलो Papdi भेज देना,order,Papdi
+WA0021,2026-11-07 09:46:00,C034,"Bhai Bhujia khatam ho gaya, 20 kg turant chahiye",order,Bhujia
+WA0028,2026-11-07 17:12:00,C016,Bhaiya 50 kg Bhujia aur 15 kg Mixture kal tak bhej do,order,Bhujia
+WA0030,2026-11-07 20:28:00,C027,Bhaiya 50 kg Sev aur 10 kg Papdi kal tak bhej do,order,Sev
+WA0023,2026-11-08 08:28:00,C023,"Bhai Papdi khatam ho gaya, 10 kg turant chahiye",order,Papdi
+WA0004,2026-11-10 16:47:00,C043,"Bhai Sev khatam ho gaya, 40 kg turant chahiye",order,Sev
+WA0034,2026-11-11 09:44:00,C026,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0024,2026-11-11 14:02:00,C032,"Payment kal tak kar dunga, Sev ka naya maal bhej dena",payment_promise,
+WA0005,2026-11-12 15:05:00,C042,"Payment kal tak kar dunga, Sev ka naya maal bhej dena",payment_promise,
+WA0007,2026-11-13 14:17:00,C020,Bhaiya 40 kg Sev aur 10 kg Khatta Meetha kal tak bhej do,order,Sev
+WA0003,2026-11-13 19:42:00,C029,"Bhai Khatta Meetha khatam ho gaya, 10 kg turant chahiye",order,Khatta Meetha
+WA0025,2026-11-15 10:25:00,C005,"Payment kal tak kar dunga, Bhujia ka naya maal bhej dena",payment_promise,
+WA0057,2026-11-15 13:31:00,C004,"Bhai Papdi khatam ho gaya, 20 kg turant chahiye",order,Papdi
+WA0059,2026-11-18 12:01:00,C029,"40 kg Khatta Meetha chahiye, rate kya chal raha hai?",price_query,Khatta Meetha
+WA0027,2026-11-18 12:58:00,C012,"Payment kal tak kar dunga, Papdi ka naya maal bhej dena",payment_promise,
+WA0032,2026-11-18 20:04:00,C009,"Bhai Sev khatam ho gaya, 20 kg turant chahiye",order,Sev
+WA0012,2026-11-22 14:19:00,C027,आज 25 किलो Khatta Meetha भेज देना,order,Khatta Meetha
+WA0002,2026-11-24 09:03:00,C004,"Bhai Sev khatam ho gaya, 20 kg turant chahiye",order,Sev
+WA0055,2026-11-24 16:10:00,C009,पिछले बिल का हिसाब भेज दो,balance_query,
+WA0056,2026-11-25 15:19:00,C014,"Payment kal tak kar dunga, Sev ka naya maal bhej dena",payment_promise,
+WA0053,2026-11-27 17:42:00,C026,"30 kg Papdi chahiye, rate kya chal raha hai?",price_query,Papdi
+WA0014,2026-11-29 16:52:00,C042,पिछले बिल का हिसाब भेज दो,balance_query,

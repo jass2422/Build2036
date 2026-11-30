@@ -1,0 +1,10 @@
+﻿rule_id,name,applies_to,trigger,source,verify,config
+MSMED-45D,Payment to micro/small suppliers within 45 days,purchase invoices from micro/small suppliers,days_since_invoice >= 45 - alert_days,"MSMED Act 2006, ss.15-16",CA,"{""limit_days"": 45, ""alert_days"": 7}"
+S43B-H,Income Tax s.43B(h): unpaid MSME dues at year end,micro/small supplier dues at 31 March,unpaid beyond limit at year end,Income Tax Act s.43B(h),CA,"{""limit_days"": 45}"
+GST-INV-FIELDS,GST tax invoice mandatory fields,sale invoices,missing gstin/hsn/place_of_supply,CGST Act and Rules,CA,"{""fields"": [""gstin"", ""invoice_no"", ""date"", ""hsn"", ""taxable_value"", ""gst_rate""]}"
+EWAY-BILL,E-way bill for goods movement above value threshold,sale invoices with goods movement,consignment_value > threshold,"CGST Rules, rule 138",CA,"{""threshold_inr"": 50000}"
+EINV-THRESHOLD,E-invoicing applicability by turnover,business,aggregate_turnover >= threshold,CBIC notifications,CA,"{""threshold_inr_crore"": 5}"
+FSSAI-RENEW,FSSAI licence renewal,food business,days_to_expiry <= alert_days,FSS Act 2006,CA,"{""alert_days"": 60}"
+EPF-ESIC,EPF and ESIC applicability by headcount,employer,employees >= threshold,"EPF Act, ESI Act",CA,"{""epf_employees"": 20, ""esic_employees"": 10}"
+STOCK-COVER,Stock cover below reorder horizon (internal rule),raw materials,cover_days <= lead_time_days + buffer,internal,owner,"{""buffer_days"": 2}"
+RECEIVABLE-AGE,Receivable overdue follow-up (internal rule),sale invoices,days_overdue >= threshold,internal,owner,"{""remind_after_days"": 7, ""escalate_after_days"": 30}"

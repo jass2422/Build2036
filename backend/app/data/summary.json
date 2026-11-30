@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-11-29",
+  "rows": {
+    "suppliers": 8,
+    "customers": 43,
+    "items": 14,
+    "invoices": 1000,
+    "invoice_lines": 1918,
+    "payments": 633,
+    "stock_ledger": 810,
+    "intake_queue": 59,
+    "whatsapp_messages": 60,
+    "voice_notes": 20,
+    "action_history": 50,
+    "compliance_rules": 9
+  },
+  "besan_cover_days_at_as_of": 3.2,
+  "planted_purchase_invoice": "INV00017",
+  "planted_sale_invoice": "INV01000",
+  "planted_retailer": "C005",
+  "min_closing_qty": 264
+}

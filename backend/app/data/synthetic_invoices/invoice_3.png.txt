@@ -1,0 +1,8 @@
+SYNTHETIC DEMO INVOICE - NOT REAL
+Supplier: Indore Packaging Works
+GSTIN: 23CCCCC0000C1Z5
+Invoice No: SYN-003
+Date: 2026-11-05
+Item: Pouches 1000 x 2 = 2000
+Amount: 2000
+GST: 360

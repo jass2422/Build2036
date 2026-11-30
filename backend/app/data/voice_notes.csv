@@ -1,0 +1,21 @@
+﻿note_id,timestamp,language,transcript,intent,entity,stt_confidence
+VN001,2026-10-23 17:25:00,hi-IN,"Gupta ji ka paisa abhi tak nahi aaya, unko yaad dilana",payment_followup,C002,0.91
+VN002,2026-11-07 16:04:00,hi-IN,peanut ka order de do kal subah tak,reorder,peanuts,0.84
+VN003,2026-09-17 19:18:00,hi-IN,"aaj ka hisaab bata do, kitna paisa atka hai",cash_summary,,0.84
+VN004,2026-09-07 19:13:00,hi-IN,"aaj ka hisaab bata do, kitna paisa atka hai",cash_summary,,0.85
+VN005,2026-09-28 18:16:00,hi-IN,मालवा बेसन का बिल कब तक देना है,compliance_query,S001,0.98
+VN006,2026-11-22 13:49:00,hi-IN,"pouch kam padne wale hain, kitne din ka bacha hai",stock_query,pouch,0.87
+VN007,2026-11-11 19:52:00,hi-IN,"pouch kam padne wale hain, kitne din ka bacha hai",stock_query,pouch,0.96
+VN008,2026-10-23 09:02:00,hi-IN,"Gupta ji ka paisa abhi tak nahi aaya, unko yaad dilana",payment_followup,C002,0.86
+VN009,2026-10-27 17:39:00,hi-IN,"kal se sev ka stock kam hai, besan kitna bacha hai",stock_query,besan,0.83
+VN010,2026-11-16 19:16:00,hi-IN,"kal se sev ka stock kam hai, besan kitna bacha hai",stock_query,besan,0.88
+VN011,2026-09-07 11:43:00,hi-IN,"aaj ka hisaab bata do, kitna paisa atka hai",cash_summary,,0.92
+VN012,2026-10-01 09:50:00,hi-IN,मालवा बेसन का बिल कब तक देना है,compliance_query,S001,0.83
+VN013,2026-10-20 15:44:00,hi-IN,"pouch kam padne wale hain, kitne din ka bacha hai",stock_query,pouch,0.89
+VN014,2026-10-02 12:28:00,hi-IN,"pouch kam padne wale hain, kitne din ka bacha hai",stock_query,pouch,0.93
+VN015,2026-09-10 09:20:00,hi-IN,peanut ka order de do kal subah tak,reorder,peanuts,0.94
+VN016,2026-09-17 07:55:00,hi-IN,peanut ka order de do kal subah tak,reorder,peanuts,0.9
+VN017,2026-09-27 07:26:00,hi-IN,"Gupta ji ka paisa abhi tak nahi aaya, unko yaad dilana",payment_followup,C002,0.82
+VN018,2026-10-02 14:52:00,hi-IN,"pouch kam padne wale hain, kitne din ka bacha hai",stock_query,pouch,0.85
+VN019,2026-10-12 18:39:00,hi-IN,peanut ka order de do kal subah tak,reorder,peanuts,0.84
+VN020,2026-10-30 15:40:00,hi-IN,मालवा बेसन का बिल कब तक देना है,compliance_query,S001,0.92

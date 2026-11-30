@@ -1,0 +1,105 @@
+{
+  "meta": {
+    "disclaimer": "All thresholds below are config values and are marked 'verify with CA'. They are not legal advice.",
+    "jurisdiction": "India",
+    "updated": "2026-11-29"
+  },
+  "rules": [
+    {
+      "id": "MSMED_45_DAY_PAYMENT",
+      "description": "Payment to micro and small suppliers must be made within 45 days of acceptance/deemed acceptance of goods or services.",
+      "source": "MSMED Act 2006, Sections 15-16 (45-day payment limit to micro/small suppliers)",
+      "evaluator": "msmed_payment_delay",
+      "trigger": {
+        "type": "payable_days_past_legal_limit",
+        "config_key": "msmed_45day"
+      },
+      "deadline": {
+        "type": "add_days_to_invoice_date",
+        "config_key": "msmed_45day"
+      },
+      "config": {
+        "legal_days": 45,
+        "applies_to_categories": ["micro", "small"],
+        "verify": "verify with CA"
+      }
+    },
+    {
+      "id": "IT_43BH_YEAR_END_DISALLOWANCE",
+      "description": "Outstanding payments to micro/small suppliers beyond the 45-day limit at fiscal year-end are disallowed as a deduction under Section 43B(h).",
+      "source": "Income Tax Act 1961, Section 43B(h) (year-end disallowance)",
+      "evaluator": "section_43bh_disallowance",
+      "trigger": {
+        "type": "payable_unpaid_at_year_end",
+        "config_key": "section_43bh"
+      },
+      "deadline": {
+        "type": "fiscal_year_end",
+        "config_key": "section_43bh"
+      },
+      "config": {
+        "legal_days": 45,
+        "applies_to_categories": ["micro", "small"],
+        "fiscal_year_end_month_day": "03-31",
+        "verify": "verify with CA"
+      }
+    },
+    {
+      "id": "GST_INVOICE_FIELD_CHECK",
+      "description": "GST invoices must carry all mandatory fields (supplier GSTIN, invoice number, HSN/SAC, tax amounts) before filing.",
+      "source": "CGST Rules 2017, Rule 46 (tax invoice particulars)",
+      "evaluator": "gst_invoice_fields",
+      "trigger": {
+        "type": "invoice_missing_required_fields",
+        "config_key": "gst_invoice_fields"
+      },
+      "deadline": {
+        "type": "next_month_filing_day",
+        "config_key": "gst_invoice_fields"
+      },
+      "config": {
+        "required_fields": ["gstin", "invoice_no", "hsn", "tax_amount"],
+        "filing_deadline_day": 11,
+        "penalty_per_invoice": 500,
+        "verify": "verify with CA"
+      }
+    },
+    {
+      "id": "EWAY_BILL_THRESHOLD",
+      "description": "An e-way bill is required when the consignment value exceeds the configured threshold and the goods are being moved.",
+      "source": "GST E-Way Bill Rules 2018, Rule 138 (value threshold)",
+      "evaluator": "eway_bill_threshold",
+      "trigger": {
+        "type": "consignment_over_threshold_without_eway",
+        "config_key": "eway_bill"
+      },
+      "deadline": {
+        "type": "before_movement",
+        "config_key": "eway_bill"
+      },
+      "config": {
+        "threshold_value": 50000,
+        "verify": "verify with CA"
+      }
+    },
+    {
+      "id": "FSSAI_LICENCE_RENEWAL",
+      "description": "FSSAI licence must be renewed before expiry; renewals can be filed up to the configured warning window ahead of expiry.",
+      "source": "FSSAI (Licensing and Registration of Food Businesses) Regulations 2011",
+      "evaluator": "fssai_licence_renewal",
+      "trigger": {
+        "type": "licence_expiring_within_window",
+        "config_key": "fssai"
+      },
+      "deadline": {
+        "type": "licence_expiry_date",
+        "config_key": "fssai"
+      },
+      "config": {
+        "warning_days": 30,
+        "penalty_if_expired": 100000,
+        "verify": "verify with CA"
+      }
+    }
+  ]
+}

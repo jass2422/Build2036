@@ -1,0 +1,8 @@
+SYNTHETIC DEMO INVOICE - NOT REAL
+Supplier: Narmada Spices
+GSTIN: 23DDDDD0000D1Z5
+Invoice No: SYN-004
+Date: 2026-11-07
+Item: Chilli Powder 10kg x 300 = 3000
+Amount: 3000
+GST: 540

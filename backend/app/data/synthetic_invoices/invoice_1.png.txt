@@ -1,0 +1,8 @@
+SYNTHETIC DEMO INVOICE - NOT REAL
+Supplier: Shree Besan Suppliers
+GSTIN: 23AAAAA0000A1Z5
+Invoice No: SYN-001
+Date: 2026-11-01
+Item: Besan 50kg x 72 = 3600
+Amount: 3600
+GST: 648
