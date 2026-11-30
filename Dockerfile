@@ -21,6 +21,6 @@ WORKDIR /app/backend
 COPY --from=python-deps /usr/local /usr/local
 COPY backend/ /app/backend/
 COPY --from=frontend-build /app/frontend/dist /app/frontend/dist
-RUN mkdir -p /data/uploads
+RUN mkdir -p /tmp/vyaparos/uploads
 EXPOSE 8000
 CMD ["sh", "-c", "uvicorn app.main:app --host 0.0.0.0 --port ${PORT:-8000}"]
