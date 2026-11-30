@@ -40,3 +40,7 @@ def vault_path() -> Path:
 
 def cache_path() -> Path:
     return Path(get_env("VYAPAROS_CACHE_PATH", str(DEFAULT_CACHE_PATH)))
+
+
+def upload_dir() -> Path:
+    return Path(get_env("VYAPAROS_UPLOAD_DIR", str(BACKEND_DIR / "app" / "data" / "uploads")))

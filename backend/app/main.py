@@ -1,7 +1,11 @@
 from __future__ import annotations
 
-from fastapi import FastAPI
+from pathlib import Path
+
+from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import FileResponse
+from fastapi.staticfiles import StaticFiles
 
 from app.api.actions import router as actions_router
 from app.api.audit import router as audit_router
@@ -15,6 +19,7 @@ from app.core.config import db_path
 from app.db.seed import seed_demo_db
 
 app = FastAPI(title="VyaparOS")
+DIST_DIR = Path(__file__).resolve().parents[2] / "frontend" / "dist"
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["http://localhost:5173", "http://127.0.0.1:5173", "http://localhost:5174", "http://127.0.0.1:5174"],
@@ -22,6 +27,11 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+@app.get("/healthz")
+def health() -> dict[str, str]:
+    return {"status": "ok"}
 
 
 @app.on_event("startup")
@@ -44,3 +54,20 @@ def _startup() -> None:
 
 for r in [ingest_router, intake_router, runs_router, insights_router, actions_router, audit_router, feedback_router, misc_router]:
     app.include_router(r)
+
+if DIST_DIR.exists():
+    assets_dir = DIST_DIR / "assets"
+    if assets_dir.exists():
+        app.mount("/assets", StaticFiles(directory=str(assets_dir)), name="assets")
+
+    @app.get("/{full_path:path}", include_in_schema=False)
+    def spa(full_path: str) -> FileResponse:
+        if full_path.startswith("api/"):
+            raise HTTPException(status_code=404, detail="Not Found")
+        root = DIST_DIR.resolve()
+        candidate = (root / full_path).resolve()
+        if root not in candidate.parents and candidate != root:
+            raise HTTPException(status_code=404, detail="Not Found")
+        if candidate.is_file():
+            return FileResponse(candidate)
+        return FileResponse(root / "index.html")

@@ -1,13 +1,15 @@
 import type { Action, Decision, IntakeItem, LlmCall, Run } from './types'
 
-const BASE = (import.meta as any).env?.VITE_API_BASE || 'http://localhost:8000'
+const env = (import.meta as any).env || {}
+const BASE = env.VITE_API_BASE ?? (env.PROD ? '' : 'http://localhost:8000')
 
 async function req<T>(path: string, init?: RequestInit): Promise<T> {
   let r: Response
   try {
     r = await fetch(`${BASE}${path}`, { ...init, headers: { ...(init?.body instanceof FormData ? {} : { 'Content-Type': 'application/json' }), ...(init?.headers || {}) } })
   } catch (e: any) {
-    throw new Error(`Cannot reach API at ${BASE}. Start backend: cd backend; python -m uvicorn app.main:app --reload --port 8000. (${e?.message || e})`)
+    const target = BASE || window.location.origin
+    throw new Error(`Cannot reach API at ${target}. Check that the backend service is running. (${e?.message || e})`)
   }
   if (!r.ok) {
     const text = await r.text().catch(() => '')

@@ -9,7 +9,7 @@ from typing import Any
 
 from app.agents.intake import process_excel, process_file, process_voice_transcript
 from app.agents.orchestrator import resume, start_run
-from app.core.config import db_path as default_db_path
+from app.core.config import db_path as default_db_path, upload_dir as default_upload_dir
 from app.db.models import connect, dump_json, load_json
 from app.feedback.capture import record_outcome as capture_outcome
 from app.feedback.metrics import get_metrics as feedback_metrics
@@ -49,8 +49,7 @@ def ensure_extra_tables(conn: sqlite3.Connection) -> None:
 
 def save_uploaded_file(filename: str, tmp_path: str, db_path: str | Path | None = None) -> Path:
     from shutil import copy2
-    db = _db(db_path)
-    dest_dir = db.parent / "app" / "data" / "uploads" if (db.parent / "app").exists() else Path(__file__).resolve().parents[1] / "data" / "uploads"
+    dest_dir = default_upload_dir()
     dest_dir.mkdir(parents=True, exist_ok=True)
     safe = Path(filename).name
     dest = dest_dir / f"{datetime.now().strftime('%Y%m%d%H%M%S')}_{safe}"

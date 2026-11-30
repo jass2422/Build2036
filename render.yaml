@@ -1,0 +1,35 @@
+services:
+  - type: web
+    name: vyaparos
+    runtime: docker
+    plan: starter
+    dockerfilePath: ./Dockerfile
+    healthCheckPath: /healthz
+    autoDeploy: true
+    disk:
+      name: vyaparos-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: PORT
+        value: 8000
+      - key: VYAPAROS_DB
+        value: /data/vyaparos.db
+      - key: VYAPAROS_CACHE_PATH
+        value: /data/llm_cache.db
+      - key: VYAPAROS_VAULT_PATH
+        value: /data/privacy_vault.enc
+      - key: VYAPAROS_UPLOAD_DIR
+        value: /data/uploads
+      - key: VYAPAROS_VAULT_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: OPENROUTER_API_KEY
+        sync: false
+      - key: OLLAMA_BASE_URL
+        value: http://localhost:11434/v1
+      - key: OLLAMA_MODEL
+        value: llama3.2
